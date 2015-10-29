@@ -23,7 +23,7 @@ Futhermore, when you try to 3D print a lens shape with DLP, you often find that,
 
 But after you clean it out, the ridges of the layers end up messing it's optical capabilities.
 
-[TODO: Insert messed up lens photo]
+<img src="./Photos/DLPLens/IMG_5885.JPG" width="400" align="center">
 
 It's the standard method, cleaning up the part, and after that, let them sit out in the sun until it cures entirely. But what if we just **don't clean the excess resin out**?
 
