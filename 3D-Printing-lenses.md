@@ -116,7 +116,7 @@ The 6mm 100-point arc lens at 10 micron performed surprisingly well. Although yo
 The grid on the microscope calibration slide is visible:
 <img src="./Photos/IMG_5920.jpg" width="400" align="center">
 
-A 100 micron diameter circle.
+A 100 micron diameter circle.  
 <img src="./Photos/IMG_5923.jpg" width="400" align="center">
 
 You can see the poly-line on the round part of that "five"
