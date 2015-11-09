@@ -17,6 +17,7 @@ It is known that resins have a continous optical behavior on the inside, and tha
 * An open source printable DLP 3D printer: [Sunrise]
 * Undyed Spot-GP resin (transparent)
 * A UV nail paint curing lamp
+* A solar-powered jewellery turning table
 * Open source CAD tools
 
 
@@ -49,7 +50,9 @@ This image is a paint stain on my table, the red shapes are about 0.5 mm in size
 <img src="./Photos/DLPLens/IMG_5863.jpg" width="200" align="center">
 
 
-After that, let's try letting it sit into an UV ray bath for enough time for the liquid excess resin to cure (about an hour). Handling them properly, now that the optical surface is fixed, the lens look like this:
+After that, let's try letting it sit into an UV ray bath for enough time for the liquid excess resin to cure (about an hour). Handling them with care, we place them onto the turning table, and the turning table inside the UV nail paint curing machine.
+
+Now that the optical surface is cured, the lens look like this:
 
 <img src="./Photos/DLPLens/IMG_5867.jpg" width="400" align="center">
 
@@ -98,7 +101,7 @@ This model was generated with this succint code, that can be seen [in this file]
 
 The "resolution" parameter decides how many points the circular sections have, 6 stl files were generated with 100-point arcs, with sphere diameters ranging from 1 to 6 mm. Also, a 500-point arc lens was generated, with a 6 mm in diameter.
 
-One of each 100-point arc lenses were printed with 10 micron layers, and the 500-point arc lens was printed with 1 micron layers. They sit on the UV nail paint curing machine for an hour. Results were confusing.
+One of each 100-point arc lenses were printed with 10 micron layers, and the 500-point arc lens was printed with 1 micron layers, stretching the machine specs a bit. They sit on the UV nail paint curing machine for an hour. Results were confusing:
 
 * None of the lenses with < 6mm in diameter was able to give a focused image, this could happen because focus location is neglected in this stage, with this method, in which the lens is just placed onto the phone front camera, with no additional apparatus.  
 * The 500-point arc lens at 1 micron layer didn't work out that well either. The results were similar to the first test, that came out with a rough tesselation, and with a cloudy center due to resin slipping away during the curing process.
@@ -122,7 +125,19 @@ You can see the poly-line on the round part of that "five"
 100 micron increments from the calibration cross.
 <img src="./Photos/OpenSCADapproach/IMG_5918.JPG" width="400" align="center">
 
+This is indeed a step forward
+
+##What we have so far
+
+* High polycount seems favorable when it comes to image quality. Low poly models give more distortion and generally a less clear image
+* This method is able to give results in a single lens optical magnifier, giving sharp images of objets of around 1 mm in size.
+* Repeatability seems to be an issue here. Results are inconsistent with the current technique. Need to work on that.
+* The uncured resin slips, leaving the layer ridges uncovered on the center of the lens. This modifies the surface, creating optical distortions.
+	* This may be worked around with a collimator, trimming the edges of the image and focusing in the center.
+
 
 ##TO DO
 
 * Note the blurry area just in the center of the image. That happens because as the lens sits for post-curing, the resin slips down the shape, leaving behind the tip of the lens, corresponding that center. **High power UV source post-curing is to be tested**.
+* Repeat the 6 mm lens in order to improve image quality along the lens. Stabilize the conditions.
+	* Try to keep the lens as level as posible while curing.
