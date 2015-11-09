@@ -56,7 +56,7 @@ Now that the optical surface is cured, the lens look like this:
 
 <img src="./Photos/DLPLens/IMG_5867.jpg" width="400" align="center">
 
-When placed on a mobile phone front camera, you can get photos like these. The image is a microscope calibration grid.
+When placed on a mobile phone front camera, you can get photos like these. The image is a microscope calibration grid.  
 <img src="./Photos/DLPLens/IMG_5877.jpg" width="400" align="center">
 
 Each of those divisions is 100 micron wide:
