@@ -75,7 +75,7 @@ With this method, you may end up with already polished lenses, whose shape is gu
 
 Let's try OpenSCAD this time. With it you can decide the amount of points to be used upon arc generation.
 
-<img src="./Photos/OpenSCADapproach/snapshot.PNG" width="400" align="center">
+<img src="./Photos/openscad/snapshot.PNG" width="400" align="center">
 
 This model was generated with this succint code, that can be seen [in this file][SphereSCAD]:
 
@@ -110,20 +110,20 @@ But
 
 The 6mm 100-point arc lens at 10 micron performed surprisingly well. Although you can see a bit of distortion and clouding on the sides, the center offers a clear image:
 
-<img src="./Photos/OpenSCADapproach/IMG_5921.JPG" width="400" align="center">
-<img src="./Photos/OpenSCADapproach/IMG_5922.JPG" width="400" align="center">
+<img src="./Photos/openscad/IMG_5921.JPG" width="400" align="center">
+<img src="./Photos/openscad/IMG_5922.JPG" width="400" align="center">
 
 The grid on the microscope calibration slide is visible:
-<img src="./Photos/OpenSCADapproach/IMG_5920.JPG" width="400" align="center">
+<img src="./Photos/openscad/IMG_5920.JPG" width="400" align="center">
 
 A 100 micron diameter circle.
-<img src="./Photos/OpenSCADapproach/IMG_5923.JPG" width="400" align="center">
+<img src="./Photos/openscad/IMG_5923.JPG" width="400" align="center">
 
 You can see the poly-line on the round part of that "five"
-<img src="./Photos/OpenSCADapproach/IMG_5919.JPG" width="400" align="center">
+<img src="./Photos/openscad/IMG_5919.JPG" width="400" align="center">
 
 100 micron increments from the calibration cross.
-<img src="./Photos/OpenSCADapproach/IMG_5918.JPG" width="400" align="center">
+<img src="./Photos/openscad/IMG_5918.JPG" width="400" align="center">
 
 This is indeed a step forward
 
