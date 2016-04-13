@@ -133,7 +133,7 @@ This is indeed a step forward
 * This method is able to give results in a single lens optical magnifier, giving sharp images of objets of around 1 mm in size.
 * Repeatability seems to be an issue here. Results are inconsistent with the current technique. Need to work on that.
 * The uncured resin slips, leaving the layer ridges uncovered on the center of the lens. This modifies the surface, creating optical distortions.
-	* This may be worked around with a collimator, trimming the edges of the image and focusing in the center.
+
 
 
 ##TO DO
