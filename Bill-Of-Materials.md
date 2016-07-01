@@ -105,6 +105,7 @@ Materials for the frame on which all the components are mounted.
 
 + Nuts
 	+ 1 x M3
+	+ 1 x M4 Hammerhead
 
 + Electronic boards
 	+ 1 x Arduino UNO compatible board
@@ -161,7 +162,7 @@ This list is condensed, but **bolts of the illumination module are not listed, a
 + 26 x M3
 + 4 x M4
 + 1 x M5
-+ 26 x Hammerhead nuts
++ 27 x Hammerhead nuts
 
 ###Aluminum profiles
 + 2 x 20x20x140mm
