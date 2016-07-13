@@ -1,5 +1,5 @@
 #MicroSpot's Bill of Materials
-This is a list of all the components, besides 3D printed parts, needed to build a functioning MicroSpot (As of the upcoming 0.1 version).
+This is a list of all the components, besides 3D printed parts, needed to build a functioning MicroSpot (version 0.1).
 
 ##Fragmented list
 
@@ -35,6 +35,8 @@ Materials for the frame on which all the components are mounted.
 
 ###Y carriage
 
+This is the materials for the Y carriage, that holds the X axis.
+
 + Bolts
 	+ 6 x M3x10mm DIN912
 
@@ -56,6 +58,8 @@ Materials for the frame on which all the components are mounted.
 
 ###X carriage
 
+The carriage that holds the sample for scannning.
+
 + Bolts
 	+ 6 x M3x12mm DIN7991
 	+ 1 x M3x60mm DIN912
@@ -70,6 +74,8 @@ Materials for the frame on which all the components are mounted.
 	+ 3 x nylon zip ties, 2,5mm width
 
 ###Phone holder
+
+This is the crane that holds the phone while it is scanning
 
 + Bolts
 	+ 2 M4x8mm DIN7984
@@ -97,6 +103,8 @@ Materials for the frame on which all the components are mounted.
 	+ 1 x Mech Endstop V1.8
 
 ###Main electronics module
+
+This is the electronics box, it holds the microcontroller and the motor drivers.
 
 + Bolts
 	+ 4 x M3x12mm DIN912
@@ -127,27 +135,35 @@ Materials for the frame on which all the components are mounted.
 
 ###Illumination module
 
-This module is specified, but still not designed, so the bill of materials may and probably *will* change.
+It's the small cannon that light the scanned area up.
 
 + Bolts 
-	+ 4 x M4x8 DIN7984
+	+ 7 x M4x8 DIN7984
+	+ 4 x M3x5 DIN7991
+	+ 2 x M4x140mm Threaded Rod
 
 + Nuts
-	+ 4 x M4 Hammerhead
+	+ 7 x M4 Hammerhead
+	+ 2 x M4
 
 + Electronics
 	+ 1 x ALU-PCB cool white LED
 	+ 1 x Sparkfun's FemtoBuck board
 
++ Connectors
+	+ 1 x Dupont prototype 2-pin female connector
+
 ##Condensed list
 
-This list is condensed, but **bolts of the illumination module are not listed, and it figures imply that you are building the XY-axis-only variant**.
+This is a condensed Bill-Of-Materials for the **XY-axis-only variant**.
 
 ###Bolts
 + 1 x M5x82mm Threaded Rod
 + 1 x M5x32mm Threaded Rod
 + 2 x M4x110mm Threaded Rod
-+ 27 x M4x8mm DIN7984
++ 2 x M4x140mm Threaded Rod
++ 34 x M4x8mm DIN7984
++ 4 x M3x5mm DIN7991
 + 6 x M3x12mm DIN7991
 + 9 x M3x10mm DIN912
 + 4 x M3x12mm DIN912
@@ -160,9 +176,9 @@ This list is condensed, but **bolts of the illumination module are not listed, a
 
 ###Nuts
 + 26 x M3
-+ 4 x M4
++ 6 x M4
 + 1 x M5
-+ 27 x Hammerhead nuts
++ 34 x Hammerhead nuts
 
 ###Aluminum profiles
 + 2 x 20x20x140mm
@@ -173,7 +189,7 @@ This list is condensed, but **bolts of the illumination module are not listed, a
 + 2 x 8x172mm
 + 2 x 8x70mm
 
-###Bearing
+###Bearings
 + 6 x 623ZZ
 + 8 x LM8UU
 
@@ -202,4 +218,5 @@ This list is condensed, but **bolts of the illumination module are not listed, a
 ###Connectors
 + 2 x Dupont prototype 4-pin female connector
 + 4 x Dupont prototype 3-pin female connector
++ 1 x Dupont prototype 2-pin female connector
 
